@@ -1,5 +1,4 @@
-<<<<<<< HEAD
-# cricket-power-hitter
+### cricket-power-hitter
 cricket-power-hitter game using python, git, github action, docker, k8s, etc
 =======
 # Cricket Power Hitter 🏏
@@ -91,4 +90,13 @@ git push origin v1.0.0
 ## Current scope
 
 This is a first playable prototype. It uses simple vector-drawn 2D graphics and simulated shot outcomes. Later releases can add sprite artwork, bowling variations, improved ball physics, sound, multiple wickets and innings.
->>>>>>> 3ba0493 (Initial release - Cricket Power Hitter v1.0)
+
+## Screenshots
+
+![alt text](<Screenshot 2026-12-01 at 7.15.15 PM.png>) 
+
+![alt text](<Screenshot 2026-12-01 at 7.16.56 PM.png>) 
+
+![alt text](<Screenshot 2026-12-01 at 7.17.15 PM.png>)
+
+![alt text](<Screenshot 2026-12-01 at 7.17.21 PM.png>)
