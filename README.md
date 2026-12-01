@@ -93,10 +93,10 @@ This is a first playable prototype. It uses simple vector-drawn 2D graphics and 
 
 ## Screenshots
 
-![alt text](<Screenshot 2026-12-01 at 7.15.15 PM.png>) 
+![Gameplay Screenshot 1](assets/Screenshot1.png)
 
-![alt text](<Screenshot 2026-12-01 at 7.16.56 PM.png>) 
+![Gameplay Screenshot 2](assets/Screenshot2.png)
 
-![alt text](<Screenshot 2026-12-01 at 7.17.15 PM.png>)
+![Gameplay Screenshot 3](assets/Screenshot3.png)
 
-![alt text](<Screenshot 2026-12-01 at 7.17.21 PM.png>)
+![Gameplay Screenshot 4](assets/Screenshot4.png)
